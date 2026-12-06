@@ -1,0 +1,14 @@
+# One cell, mixed traffic: used to time the scheduler in-situ at 50..500 UEs.
+cells: 1
+ues_per_cell: 200
+duration_s: 5
+speeds_kmh: [3, 30, 120]
+traffic:
+  voice: 0.30
+  video: 0.05
+  ftp: 0.35
+  full_buffer: 0.30
+ftp:
+  arrival_rate_hz: 0.2
+sched:
+  pdcch_max_ue: 16

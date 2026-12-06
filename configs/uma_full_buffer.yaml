@@ -1,0 +1,13 @@
+# 3-site UMa, full-buffer users only: the classic scheduler comparison (fairness vs throughput).
+cells: 3
+ues_per_cell: 50
+duration_s: 10
+speeds_kmh: [3, 30, 120]
+traffic:
+  full_buffer: 1.0
+cqi:
+  table: 2
+  period_slots: 10
+  delay_slots: 4
+sched:
+  pdcch_max_ue: 16

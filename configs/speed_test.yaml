@@ -1,0 +1,12 @@
+# Stale-CQI study: all UEs at one speed (override speeds_kmh), full buffer, PF.
+cells: 3
+ues_per_cell: 30
+duration_s: 10
+speeds_kmh: [3]
+traffic:
+  full_buffer: 1.0
+cqi:
+  period_slots: 10
+  delay_slots: 4
+la:
+  olla: true

@@ -1,0 +1,25 @@
+{
+  "scheduler": "qos_pf",
+  "seed": 42,
+  "cells": 1,
+  "ues_per_cell": 400,
+  "duration_s": 5,
+  "slots": 10000,
+  "wall_s": 1.74808,
+  "cell_throughput_mbps": 117.749,
+  "shannon_bound_mbps": 438.505,
+  "shannon_violations": 0,
+  "classes": {
+    "all": {"n": 400, "mean_mbps": 0.294372, "p5_mbps": 0, "p50_mbps": 0.024, "p95_mbps": 0.347456, "jain": 0.0782644},
+    "full_buffer": {"n": 120, "mean_mbps": 0.168447, "p5_mbps": 0.0143263, "p50_mbps": 0.160819, "p95_mbps": 0.303142, "jain": 0.749664},
+    "voice": {"n": 120, "mean_mbps": 0.0237856, "p5_mbps": 0.023808, "p50_mbps": 0.024, "p95_mbps": 0.024, "jain": 0.997594},
+    "video": {"n": 20, "mean_mbps": 4.2797, "p5_mbps": 2.11615, "p50_mbps": 4.386, "p95_mbps": 6.67176, "jain": 0.838944},
+    "ftp": {"n": 140, "mean_mbps": 0.0649062, "p5_mbps": 0, "p50_mbps": 0.0265472, "p95_mbps": 0.25053, "jain": 0.3612}
+  },
+  "voice": {"packets": 30000, "late": 0, "late_pct": 0, "delay_p50_ms": 0.5, "delay_p99_ms": 0.5},
+  "video": {"packets": 37876, "late_pct": 4.88468, "delay_p99_ms": 499, "gbr_satisfied_pct": 90},
+  "ftp_files": 134,
+  "link": {"first_tx": 87000, "bler_first_tx": 0.139149, "bler_olla_controllable": 0.127118, "olla_controllable_share": 0.846713, "residual_bler": 0.00551724, "tb_new": 87034, "tb_ok": 86510, "tb_open_end": 44, "retx": 15204, "nack_retx": 15204, "retx_pending_end": 0, "harq_fail": 480, "rbg_utilisation": 0.999583, "dci_per_slot": 10.2238},
+  "sched_latency_us": {"p50": 17.891, "p99": 52.596, "p999": 144.924, "max": 1101.4, "mean": 20.0737},
+  "bytes": {"arrived": 133286186, "delivered": 73592975, "harq_lost": 104002, "dropped_late": 0, "dropped_overflow": 1360500, "in_buffer": 58183529, "in_harq": 45180, "balanced": true}
+}

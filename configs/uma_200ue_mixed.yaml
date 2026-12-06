@@ -1,0 +1,63 @@
+# 3-site UMa, 200 UEs per cell, mixed traffic. Main scenario for the README table.
+cells: 3
+ues_per_cell: 200
+duration_s: 10
+carrier_ghz: 3.5
+isd_m: 500
+tx_power_dbm: 49
+bs_gain_dbi: 8
+noise_figure_db: 7
+indoor_fraction: 0.8
+speeds_kmh: [3, 30, 120]
+
+channel:
+  fading: true
+  shadowing: true
+  interference: true
+  delay_spread_ns: 300
+
+traffic:          # share of UEs per class
+  voice: 0.30
+  video: 0.05
+  ftp: 0.35
+  full_buffer: 0.30
+
+voice:            # VoNR, 5QI 1
+  period_ms: 20
+  packet_bytes: 60
+  budget_ms: 100
+
+video:            # CBR, 5QI 2
+  min_mbps: 2
+  max_mbps: 8
+  packet_bytes: 1500
+  budget_ms: 150
+
+ftp:              # 3GPP FTP model 3: Poisson arrivals, log-normal file size
+  mean_file_mb: 0.5
+  sigma: 0.8
+  max_file_mb: 5
+  arrival_rate_hz: 0.2
+
+cqi:
+  table: 2        # 256QAM
+  period_slots: 10
+  delay_slots: 4
+  subband_prbs: 16
+
+la:
+  olla: true
+  bler_target: 0.1
+  olla_step_db: 0.5
+  bler_slope: 3.0
+
+harq:
+  processes: 16
+  max_tx: 4
+  k1_slots: 4
+  combining: chase
+
+sched:
+  pdcch_max_ue: 16
+  pf_window_slots: 100
+  voice_urgent_frac: 0.5
